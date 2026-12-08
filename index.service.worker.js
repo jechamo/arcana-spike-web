@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796638038|4708330';
+const CACHE_VERSION = '1796726979|4148377';
 /** @type {string} */
 const CACHE_PREFIX = 'Arcana Spike-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
