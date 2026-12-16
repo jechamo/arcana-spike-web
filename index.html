@@ -98,7 +98,7 @@ body {
 // Included in the exported page by build_web.py. Godot retains gamepad and keyboard input.
 window.ArcanaOpening = {
     done: false,
-    start(track, volume, skip, resume) {
+    start(lang, track, volume, skip, resume) {
         this.done = false;
         const layer = document.createElement("div");
         layer.style.cssText = "position:fixed;inset:0;z-index:1000;background:black;display:grid;place-items:center";
@@ -107,7 +107,7 @@ window.ArcanaOpening = {
         video.playsInline = true;
         video.volume = Math.max(0, Math.min(1, volume));
         video.muted = volume <= 0;
-        video.src = "opening_" + track + ".mp4";
+        video.src = "opening_" + lang + "_" + track + ".mp4";
         const hint = document.createElement("span");
         hint.textContent = skip;
         hint.style.cssText = "position:absolute;bottom:5%;right:5%;color:white;text-shadow:0 1px 4px black;font:bold 14px sans-serif";
@@ -175,7 +175,7 @@ window.ArcanaOpening = {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":80338752,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":80346048,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
